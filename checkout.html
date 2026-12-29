@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de pago seguro en Élégance Couture. Completa tu compra en 3 sencillos pasos: datos personales, dirección y pago.">
+    <meta name="keywords" content="checkout, pago, compra, formulario, elegance couture">
+    <title>Pago Seguro - Élégance Couture</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="robots" content="noindex">
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- HEADER / NAVBAR -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between" aria-label="Principal">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <a href="index.html" class="text-2xl font-bold text-gray-900">
+                    ÉLÉGANCE <span class="text-yellow-700">COUTURE</span>
+                </a>
+            </div>
+
+            <!-- Barra de búsqueda (visible en móvil con <details>) -->
+            <div class="flex flex-1 mx-4 sm:mx-8 items-center gap-2">
+                <!-- Menú desplegable búsqueda en móvil -->
+                <details class="md:hidden w-full">
+                    <summary class="cursor-pointer text-sm font-medium hover:text-yellow-700 transition">🔍</summary>
+                    <div class="absolute left-4 right-4 top-16 bg-white border border-gray-300 rounded-lg p-2 shadow-lg z-40">
+                        <form role="search">
+                            <input type="search" placeholder="Buscar prendas..." aria-label="Buscar prendas"
+                                class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-700">
+                        </form>
+                    </div>
+                </details>
+                <!-- Barra de búsqueda (visible en desktop) -->
+                <form role="search" class="hidden md:flex flex-1">
+                    <input type="search" placeholder="Buscar prendas..." aria-label="Buscar prendas"
+                        class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-700">
+                </form>
+            </div>
+
+            <!-- Menú de usuario (derecha) -->
+            <div class="flex items-center gap-4 sm:gap-6">
+                <a href="#" class="text-sm font-medium hover:text-yellow-700 transition">Cuenta</a>
+                <a href="carrito.html" class="text-sm font-medium hover:text-yellow-700 transition" aria-label="Ver carrito de compras">
+                    <span aria-hidden="true">🛒</span> Carrito
+                </a>
+                <a href="#" class="text-sm font-medium hover:text-yellow-700 transition" aria-label="Ver favoritos">
+                    <span aria-hidden="true">❤️</span>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Categorías secundarias (ocultas en móvil con <details>) -->
+        <nav class="bg-gray-50 border-t border-gray-200" aria-label="Categorías">
+            <!-- Versión móvil: menú desplegable -->
+            <details class="sm:hidden px-4 py-2">
+                <summary class="cursor-pointer text-sm font-medium hover:text-yellow-700 transition">Categorías</summary>
+                <div class="mt-2 space-y-2">
+                    <a href="catalogo.html?cat=calzados" class="block hover:text-yellow-700 transition">Calzados</a>
+                    <a href="catalogo.html?cat=pantalones" class="block hover:text-yellow-700 transition">Pantalones</a>
+                    <a href="catalogo.html?cat=camisas" class="block hover:text-yellow-700 transition">Camisas</a>
+                    <a href="catalogo.html?cat=accesorios" class="block hover:text-yellow-700 transition">Accesorios</a>
+                </div>
+            </details>
+            <!-- Versión desktop: fila continua -->
+            <div class="hidden sm:block max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex gap-6 py-3 text-sm">
+                <a href="catalogo.html?cat=calzados" class="hover:text-yellow-700 transition">Calzados</a>
+                <a href="catalogo.html?cat=pantalones" class="hover:text-yellow-700 transition">Pantalones</a>
+                <a href="catalogo.html?cat=camisas" class="hover:text-yellow-700 transition">Camisas</a>
+                <a href="catalogo.html?cat=accesorios" class="hover:text-yellow-700 transition">Accesorios</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- TÍTULO DE PÁGINA -->
+        <section class="bg-white border-b border-gray-200 py-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-4xl font-bold">Pago Seguro</h1>
+                <p class="text-gray-600 mt-2">Completa tu compra en 3 sencillos pasos</p>
+            </div>
+        </section>
+
+        <!-- INDICADOR DE PASOS -->
+        <section class="bg-white border-b border-gray-200 py-6">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between">
+                    <!-- Paso 1 -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="w-10 h-10 rounded-full bg-yellow-700 text-white flex items-center justify-center font-bold mb-2">
+                            1
+                        </div>
+                        <span class="text-sm font-semibold text-center">Datos Personales</span>
+                    </div>
+                    <div class="flex-1 h-1 bg-gray-300 mx-2 mb-6"></div>
+
+                    <!-- Paso 2 -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="w-10 h-10 rounded-full bg-yellow-700 text-white flex items-center justify-center font-bold mb-2">
+                            2
+                        </div>
+                        <span class="text-sm font-semibold text-center">Dirección</span>
+                    </div>
+                    <div class="flex-1 h-1 bg-gray-300 mx-2 mb-6"></div>
+
+                    <!-- Paso 3 -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="w-10 h-10 rounded-full bg-yellow-700 text-white flex items-center justify-center font-bold mb-2">
+                            3
+                        </div>
+                        <span class="text-sm font-semibold text-center">Pago</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTENEDOR PRINCIPAL -->
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <form class="space-y-8">
+
+                <!-- ============================================
+                    PASO 1: DATOS PERSONALES
+                    ============================================ -->
+                <section class="bg-white rounded-lg shadow-md p-6 md:p-8 border-l-4 border-yellow-700">
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-yellow-700 text-white flex items-center justify-center text-sm font-bold">1</span>
+                        Datos Personales
+                    </h2>
+
+                    <fieldset class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Nombre -->
+                            <div>
+                                <label for="firstName" class="block text-sm font-semibold mb-2">Nombre *</label>
+                                <input type="text" id="firstName" name="firstName" required
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                    placeholder="Juan">
+                            </div>
+
+                            <!-- Apellido -->
+                            <div>
+                                <label for="lastName" class="block text-sm font-semibold mb-2">Apellido *</label>
+                                <input type="text" id="lastName" name="lastName" required
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                    placeholder="García">
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div>
+                            <label for="email" class="block text-sm font-semibold mb-2">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                placeholder="juan@example.com">
+                        </div>
+
+                        <!-- Teléfono -->
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold mb-2">Teléfono *</label>
+                            <input type="tel" id="phone" name="phone" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                placeholder="+34 912 34 56 78">
+                        </div>
+
+                        <!-- Género (opcional) -->
+                        <div>
+                            <span class="block text-sm font-semibold mb-3">Género (opcional)</span>
+                            <div class="flex gap-6">
+                                <label class="flex items-center gap-2 cursor-pointer">
+                                    <input type="radio" name="gender" value="hombre" class="w-4 h-4">
+                                    <span>Hombre</span>
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer">
+                                    <input type="radio" name="gender" value="mujer" class="w-4 h-4">
+                                    <span>Mujer</span>
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer">
+                                    <input type="radio" name="gender" value="otro" class="w-4 h-4">
+                                    <span>Otro</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Aceptar Newsletter -->
+                        <div class="flex items-center gap-3">
+                            <input type="checkbox" id="newsletter" name="newsletter" class="w-4 h-4">
+                            <label for="newsletter" class="text-sm text-gray-700">
+                                Deseo recibir ofertas y promociones por correo electrónico
+                            </label>
+                        </div>
+                    </fieldset>
+                </section>
+
+                <!-- ============================================
+                    PASO 2: DIRECCIÓN DE ENTREGA
+                    ============================================ -->
+                <section class="bg-white rounded-lg shadow-md p-6 md:p-8 border-l-4 border-yellow-700">
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-yellow-700 text-white flex items-center justify-center text-sm font-bold">2</span>
+                        Dirección de Entrega
+                    </h2>
+
+                    <fieldset class="space-y-6">
+                        <!-- Calle -->
+                        <div>
+                            <label for="street" class="block text-sm font-semibold mb-2">Calle y Número *</label>
+                            <input type="text" id="street" name="street" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                placeholder="Avenida Principal 123">
+                        </div>
+
+                        <!-- Apartamento/Suite -->
+                        <div>
+                            <label for="apartment" class="block text-sm font-semibold mb-2">Apartamento, Piso o Suite (opcional)</label>
+                            <input type="text" id="apartment" name="apartment"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                placeholder="Piso 4, Puerta B">
+                        </div>
+
+                        <!-- Ciudad y Código Postal -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="city" class="block text-sm font-semibold mb-2">Ciudad *</label>
+                                <input type="text" id="city" name="city" required
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                    placeholder="Madrid">
+                            </div>
+                            <div>
+                                <label for="zipcode" class="block text-sm font-semibold mb-2">Código Postal *</label>
+                                <input type="text" id="zipcode" name="zipcode" required
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                    placeholder="28001">
+                            </div>
+                        </div>
+
+                        <!-- Provincia/Estado y País -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="province" class="block text-sm font-semibold mb-2">Provincia/Estado *</label>
+                                <input type="text" id="province" name="province" required
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                    placeholder="Madrid">
+                            </div>
+                            <div>
+                                <label for="country" class="block text-sm font-semibold mb-2">País *</label>
+                                <select id="country" name="country" required
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700">
+                                    <option value="">Selecciona un país</option>
+                                    <option value="españa">España</option>
+                                    <option value="france">Francia</option>
+                                    <option value="italia">Italia</option>
+                                    <option value="alemania">Alemania</option>
+                                    <option value="otro">Otro país</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Instrucciones de entrega (opcional) -->
+                        <div>
+                            <label for="instructions" class="block text-sm font-semibold mb-2">Instrucciones de Entrega (opcional)</label>
+                            <textarea id="instructions" name="instructions" rows="3"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                placeholder="Ej: Llamar a la puerta, dejar en recepción, etc."></textarea>
+                        </div>
+                    </fieldset>
+                </section>
+
+                <!-- ============================================
+                    PASO 3: PAGO CON TARJETA
+                    ============================================ -->
+                <section class="bg-white rounded-lg shadow-md p-6 md:p-8 border-l-4 border-yellow-700">
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-yellow-700 text-white flex items-center justify-center text-sm font-bold">3</span>
+                        Información de Pago
+                    </h2>
+
+                    <fieldset class="space-y-6">
+                        <!-- Nombre titular tarjeta -->
+                        <div>
+                            <label for="cardName" class="block text-sm font-semibold mb-2">Nombre del Titular de la Tarjeta *</label>
+                            <input type="text" id="cardName" name="cardName" required
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                placeholder="JUAN GARCIA GOMEZ">
+                        </div>
+
+                        <!-- Número de tarjeta -->
+                        <div>
+                            <label for="cardNumber" class="block text-sm font-semibold mb-2">Número de Tarjeta *</label>
+                            <input type="text" id="cardNumber" name="cardNumber" required maxlength="19"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                placeholder="1234 5678 9012 3456">
+                        </div>
+
+                        <!-- Fecha de vencimiento y CVV -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="expiry" class="block text-sm font-semibold mb-2">Fecha de Vencimiento *</label>
+                                <input type="text" id="expiry" name="expiry" required maxlength="5" placeholder="MM/YY"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700">
+                            </div>
+                            <div>
+                                <label for="cvv" class="block text-sm font-semibold mb-2">CVV *</label>
+                                <input type="text" id="cvv" name="cvv" required maxlength="4"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-700"
+                                    placeholder="123">
+                            </div>
+                        </div>
+
+                        <!-- Aceptar términos -->
+                        <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+                            <label class="flex items-start gap-3 cursor-pointer">
+                                <input type="checkbox" name="terms" required class="w-4 h-4 mt-1">
+                                <span class="text-sm text-gray-700">
+                                    Acepto los <a href="#" class="text-yellow-700 font-semibold hover:underline">Términos y Condiciones</a> 
+                                    y la <a href="#" class="text-yellow-700 font-semibold hover:underline">Política de Privacidad</a>
+                                </span>
+                            </label>
+                        </div>
+                    </fieldset>
+                </section>
+
+                <!-- RESUMEN DE COMPRA (pegajoso en desktop) -->
+                <aside class="bg-white rounded-lg shadow-md p-6 md:p-8 border-t-4 border-yellow-700">
+                    <h3 class="text-xl font-bold mb-4">Resumen de tu Compra</h3>
+                    
+                    <div class="space-y-3 mb-6 pb-6 border-b border-gray-200">
+                        <div class="flex justify-between text-gray-700">
+                            <span>Subtotal (3 productos)</span>
+                            <span class="font-semibold">$264</span>
+                        </div>
+                        <div class="flex justify-between text-gray-700">
+                            <span>Impuestos (21%)</span>
+                            <span class="font-semibold">$55.44</span>
+                        </div>
+                        <div class="flex justify-between text-gray-700">
+                            <span>Envío</span>
+                            <span class="font-semibold text-green-600">Gratis</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <div class="flex justify-between items-center text-2xl font-bold">
+                            <span>Total</span>
+                            <span class="text-yellow-700">$319.44</span>
+                        </div>
+                    </div>
+
+                    <!-- Botón de envío -->
+                    <button type="submit" class="w-full bg-gray-900 text-white font-bold py-4 px-6 rounded-lg hover:bg-yellow-700 transition text-lg">
+                        ✓ Completar Compra
+                    </button>
+
+                    <!-- Seguridad -->
+                    <p class="text-center text-xs text-gray-600 mt-4">
+                        🔒 Tu información de pago es 100% segura y encriptada
+                    </p>
+                </aside>
+
+                <!-- Volver al carrito -->
+                <div class="text-center">
+                    <a href="carrito.html" class="text-gray-600 hover:text-yellow-700 transition font-medium">
+                        ← Volver al Carrito
+                    </a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-8">
+                <!-- Categorías -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Categorías</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="catalogo.html?cat=calzados" class="hover:text-yellow-700 transition">Calzados</a></li>
+                        <li><a href="catalogo.html?cat=pantalones" class="hover:text-yellow-700 transition">Pantalones</a></li>
+                        <li><a href="catalogo.html?cat=camisas" class="hover:text-yellow-700 transition">Camisas</a></li>
+                        <li><a href="catalogo.html?cat=accesorios" class="hover:text-yellow-700 transition">Accesorios</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-yellow-700 transition">Términos y Condiciones</a></li>
+                        <li><a href="#" class="hover:text-yellow-700 transition">Política de Privacidad</a></li>
+                        <li><a href="#" class="hover:text-yellow-700 transition">Sobre la Marca</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Contacto</h3>
+                    <p class="text-sm mb-2">📧 info@elegancecouture.fr</p>
+                    <p class="text-sm mb-2">📱 +33 (0)1 23 45 67 89</p>
+                    <p class="text-sm">📍 París, Francia</p>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 pt-8 text-center text-sm">
+                <p>&copy; 2024copy; 2026 Élégance Couture. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
