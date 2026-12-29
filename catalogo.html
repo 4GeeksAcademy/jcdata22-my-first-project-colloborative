@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo completo de Élégance Couture. Descubre nuestros 20+ productos con filtros por categoría y talla.">
+    <meta name="keywords" content="catálogo, productos, ropa, moda, tienda online">
+    <title>Catálogo de Productos - Élégance Couture</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Schema.org: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "<!-- Reemplazar por la URL real -->"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Catálogo",
+                "item": "<!-- Reemplazar por la URL real -->/catalogo.html"
+            }
+        ]
+    }
+    </script>
+
+    <!-- Schema.org: CollectionPage -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Catálogo de Productos",
+        "url": "<!-- Reemplazar por la URL real -->/catalogo.html",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Chaqueta Denim Premium", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 2, "name": "Pantalón Lino Blanco", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 3, "name": "Camisa Lila Pastel", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 4, "name": "Zapatos Oxford Negro", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 5, "name": "Blazer Gris Oscuro", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 6, "name": "Cinturón Cuero Italiano", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 7, "name": "Falda Ajustada Negra", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 8, "name": "Bufanda Lana Premium", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 9, "name": "Zapatos Loafer Marrón", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 10, "name": "Camiseta Básica Blanca", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 11, "name": "Jeans Azul Claro Slim", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 12, "name": "Abrigo Largo Camel", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 13, "name": "Chaleco Punto Gris", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 14, "name": "Botas Altas Negras", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 15, "name": "Bolso Piel Italiano", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 16, "name": "Sombrero Lino Crema", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 17, "name": "Shorts Lino Beige", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 18, "name": "Cardigan Rosa Pastel", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 19, "name": "Guantes Lana Negros", "url": "<!-- Reemplazar por la URL real -->/producto.html"},
+                {"@type": "ListItem", "position": 20, "name": "Zapatillas Deportivas Blancas", "url": "<!-- Reemplazar por la URL real -->/producto.html"}
+            ]
+        }
+    }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- HEADER / NAVBAR -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between" aria-label="Principal">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <a href="index.html" class="text-2xl font-bold text-gray-900">
+                    ÉLÉGANCE <span class="text-yellow-700">COUTURE</span>
+                </a>
+            </div>
+
+            <!-- Barra de búsqueda (visible en móvil con <details>) -->
+            <div class="flex flex-1 mx-4 sm:mx-8 items-center gap-2">
+                <!-- Menú desplegable búsqueda en móvil -->
+                <details class="md:hidden w-full">
+                    <summary class="cursor-pointer text-sm font-medium hover:text-yellow-700 transition">🔍</summary>
+                    <div class="absolute left-4 right-4 top-16 bg-white border border-gray-300 rounded-lg p-2 shadow-lg z-40">
+                        <form role="search">
+                            <input type="search" placeholder="Buscar prendas..." aria-label="Buscar prendas"
+                                class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-700">
+                        </form>
+                    </div>
+                </details>
+                <!-- Barra de búsqueda (visible en desktop) -->
+                <form role="search" class="hidden md:flex flex-1">
+                    <input type="search" placeholder="Buscar prendas..." aria-label="Buscar prendas"
+                        class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-700">
+                </form>
+            </div>
+
+            <!-- Menú de usuario (derecha) -->
+            <div class="flex items-center gap-4 sm:gap-6">
+                <a href="#" class="text-sm font-medium hover:text-yellow-700 transition">Cuenta</a>
+                <a href="carrito.html" class="text-sm font-medium hover:text-yellow-700 transition" aria-label="Ver carrito de compras">
+                    <span aria-hidden="true">🛒</span> Carrito
+                </a>
+                <a href="#" class="text-sm font-medium hover:text-yellow-700 transition" aria-label="Ver favoritos">
+                    <span aria-hidden="true">❤️</span>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Categorías secundarias (ocultas en móvil con <details>) -->
+        <nav class="bg-gray-50 border-t border-gray-200" aria-label="Categorías">
+            <!-- Versión móvil: menú desplegable -->
+            <details class="sm:hidden px-4 py-2">
+                <summary class="cursor-pointer text-sm font-medium hover:text-yellow-700 transition">Categorías</summary>
+                <div class="mt-2 space-y-2">
+                    <a href="catalogo.html?cat=calzados" class="block hover:text-yellow-700 transition">Calzados</a>
+                    <a href="catalogo.html?cat=pantalones" class="block hover:text-yellow-700 transition">Pantalones</a>
+                    <a href="catalogo.html?cat=camisas" class="block hover:text-yellow-700 transition">Camisas</a>
+                    <a href="catalogo.html?cat=accesorios" class="block hover:text-yellow-700 transition">Accesorios</a>
+                </div>
+            </details>
+            <!-- Versión desktop: fila continua -->
+            <div class="hidden sm:block max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex gap-6 py-3 text-sm">
+                <a href="catalogo.html?cat=calzados" class="hover:text-yellow-700 transition">Calzados</a>
+                <a href="catalogo.html?cat=pantalones" class="hover:text-yellow-700 transition">Pantalones</a>
+                <a href="catalogo.html?cat=camisas" class="hover:text-yellow-700 transition">Camisas</a>
+                <a href="catalogo.html?cat=accesorios" class="hover:text-yellow-700 transition">Accesorios</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- TÍTULO DE PÁGINA -->
+        <section class="bg-white border-b border-gray-200 py-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-4xl font-bold">Catálogo de Productos</h1>
+                <p class="text-gray-600 mt-2">Explora nuestra completa colección de prendas exclusivas</p>
+            </div>
+        </section>
+
+        <!-- CONTENEDOR PRINCIPAL: FILTROS + PRODUCTOS -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+                <!-- BARRA DE FILTROS (Izquierda) -->
+                <aside class="md:col-span-1">
+                    <div class="bg-white rounded-lg shadow-md p-6 sticky top-24">
+                        <h2 class="font-bold text-lg mb-6">Filtros</h2>
+
+                        <!-- Filtro por Categoría -->
+                        <fieldset class="mb-8 pb-8 border-b border-gray-200">
+                            <legend class="font-semibold mb-4">Categoría</legend>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="category" value="calzados" class="w-4 h-4">
+                                    <span class="text-sm">Calzados</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="category" value="pantalones" class="w-4 h-4">
+                                    <span class="text-sm">Pantalones</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="category" value="camisas" class="w-4 h-4">
+                                    <span class="text-sm">Camisas</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="category" value="accesorios" class="w-4 h-4">
+                                    <span class="text-sm">Accesorios</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <!-- Filtro por Talla -->
+                        <fieldset>
+                            <legend class="font-semibold mb-4">Talla</legend>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="size" value="xs" class="w-4 h-4">
+                                    <span class="text-sm">XS</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="size" value="s" class="w-4 h-4">
+                                    <span class="text-sm">S</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="size" value="m" class="w-4 h-4">
+                                    <span class="text-sm">M</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="size" value="l" class="w-4 h-4">
+                                    <span class="text-sm">L</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="size" value="xl" class="w-4 h-4">
+                                    <span class="text-sm">XL</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" name="size" value="xxl" class="w-4 h-4">
+                                    <span class="text-sm">XXL</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </aside>
+
+                <!-- GRID DE PRODUCTOS (Derecha) -->
+                <section class="md:col-span-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        <!-- Producto 1 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Chaqueta+Denim" alt="Chaqueta denim azul clásica" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Chaqueta Denim Premium</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: JCK-001</p>
+                                <span class="text-yellow-700 font-bold text-xl">89 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Chaqueta Denim Premium">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 2 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Pantalon+Blanco" alt="Pantalón blanco elegante" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Pantalón Lino Blanco</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: PAN-045</p>
+                                <span class="text-yellow-700 font-bold text-xl">65 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Pantalón Lino Blanco">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 3 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Camisa+Lila" alt="Camisa lila suave" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Camisa Lila Pastel</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: CAM-032</p>
+                                <span class="text-yellow-700 font-bold text-xl">55 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Camisa Lila Pastel">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 4 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Zapatos+Negro" alt="Zapatos negros de cuero" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Zapatos Oxford Negro</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ZAP-078</p>
+                                <span class="text-yellow-700 font-bold text-xl">120 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Zapatos Oxford Negro">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 5 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Blazer+Gris" alt="Blazer gris moderno" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Blazer Gris Oscuro</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: BLZ-012</p>
+                                <span class="text-yellow-700 font-bold text-xl">95 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Blazer Gris Oscuro">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 6 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Cinturon+Cuero" alt="Cinturón de cuero italiano" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Cinturón Cuero Italiano</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: CIN-056</p>
+                                <span class="text-yellow-700 font-bold text-xl">45 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Cinturón Cuero Italiano">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 7 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Falda+Negra" alt="Falda negra ajustada" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Falda Ajustada Negra</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: FAL-089</p>
+                                <span class="text-yellow-700 font-bold text-xl">72 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Falda Ajustada Negra">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 8 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Bufanda+Lana" alt="Bufanda de lana suave" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Bufanda Lana Premium</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: BUF-023</p>
+                                <span class="text-yellow-700 font-bold text-xl">38 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Bufanda Lana Premium">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 9 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Zapatos+Marron" alt="Zapatos marrones cómodos" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Zapatos Loafer Marrón</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ZAP-114</p>
+                                <span class="text-yellow-700 font-bold text-xl">105 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Zapatos Loafer Marrón">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 10 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Camiseta+Basica" alt="Camiseta básica blanca" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Camiseta Básica Blanca</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: CAM-067</p>
+                                <span class="text-yellow-700 font-bold text-xl">29 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Camiseta Básica Blanca">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 11 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Jeans+Azul" alt="Jeans azul claro moderno" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Jeans Azul Claro Slim</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: PAN-091</p>
+                                <span class="text-yellow-700 font-bold text-xl">68 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Jeans Azul Claro Slim">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 12 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Abrigo+Largo" alt="Abrigo largo de invierno" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Abrigo Largo Camel</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ABR-034</p>
+                                <span class="text-yellow-700 font-bold text-xl">145 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Abrigo Largo Camel">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 13 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Chaleco+Punto" alt="Chaleco de punto gris" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Chaleco Punto Gris</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: CHA-050</p>
+                                <span class="text-yellow-700 font-bold text-xl">52 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Chaleco Punto Gris">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 14 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Botas+Negras" alt="Botas negras altas de cuero" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Botas Altas Negras</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ZAP-129</p>
+                                <span class="text-yellow-700 font-bold text-xl">135 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Botas Altas Negras">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 15 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Bolso+Piel" alt="Bolso de piel italiana marrón" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Bolso Piel Italiano</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ACC-075</p>
+                                <span class="text-yellow-700 font-bold text-xl">155 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Bolso Piel Italiano">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 16 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Sombreros+Lino" alt="Sombrero de lino para verano" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Sombrero Lino Crema</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ACC-088</p>
+                                <span class="text-yellow-700 font-bold text-xl">42 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Sombrero Lino Crema">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 17 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Shorts+Beige" alt="Shorts beige para verano" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Shorts Lino Beige</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: PAN-102</p>
+                                <span class="text-yellow-700 font-bold text-xl">48 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Shorts Lino Beige">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 18 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Cardigan+Rosa" alt="Cardigan rosa suave" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Cardigan Rosa Pastel</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: CHA-063</p>
+                                <span class="text-yellow-700 font-bold text-xl">67 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Cardigan Rosa Pastel">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 19 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Guantes+Lana" alt="Guantes de lana negros" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Guantes Lana Negros</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ACC-041</p>
+                                <span class="text-yellow-700 font-bold text-xl">28 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Guantes Lana Negros">Ver Producto</a>
+                            </div>
+                        </article>
+
+                        <!-- Producto 20 -->
+                        <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                            <img src="https://placehold.co/300x400?text=Zapatos+Deportivos" alt="Zapatos deportivos blancos" width="300" height="400" loading="lazy" class="w-full h-56 object-cover">
+                            <div class="p-4">
+                                <h3 class="font-semibold text-lg mb-1">Zapatillas Deportivas Blancas</h3>
+                                <p class="text-gray-600 text-xs mb-3">Ref: ZAP-156</p>
+                                <span class="text-yellow-700 font-bold text-xl">79 €</span>
+                                <a href="producto.html" class="block mt-3 bg-gray-900 text-white text-center py-2 rounded hover:bg-yellow-700 transition text-sm" aria-label="Ver Zapatillas Deportivas Blancas">Ver Producto</a>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-8">
+                <!-- Categorías -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Categorías</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="catalogo.html?cat=calzados" class="hover:text-yellow-700 transition">Calzados</a></li>
+                        <li><a href="catalogo.html?cat=pantalones" class="hover:text-yellow-700 transition">Pantalones</a></li>
+                        <li><a href="catalogo.html?cat=camisas" class="hover:text-yellow-700 transition">Camisas</a></li>
+                        <li><a href="catalogo.html?cat=accesorios" class="hover:text-yellow-700 transition">Accesorios</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-yellow-700 transition">Términos y Condiciones</a></li>
+                        <li><a href="#" class="hover:text-yellow-700 transition">Política de Privacidad</a></li>
+                        <li><a href="#" class="hover:text-yellow-700 transition">Sobre la Marca</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Contacto</h3>
+                    <p class="text-sm mb-2">📧 info@elegancecouture.fr</p>
+                    <p class="text-sm mb-2">📱 +33 (0)1 23 45 67 89</p>
+                    <p class="text-sm">📍 París, Francia</p>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 pt-8 text-center text-sm">
+                <p>&copy; 2024copy; 2026 Élégance Couture. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
